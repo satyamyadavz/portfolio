@@ -1,5 +1,5 @@
 # Personal Portfolio 🔥
-> https://rajaprerak.github.io/
+> https://github.com/satyamyadavz
 
 :star: Star me on GitHub — it helps!
 
@@ -10,11 +10,11 @@
 
 ### Website Preview
 #### Home Page
-<img src="website_images/HomePage.gif" width="900">
+<img src="website_images/home.jpg" width="900">
 
 
 #### About Page
-<img src="website_images/AboutPage.png" width="900">
+<img src="website_images/about.jpg" width="900">
 
 
 #### Projects Page
